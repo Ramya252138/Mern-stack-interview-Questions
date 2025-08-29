@@ -1,0 +1,36 @@
+Telstra is an Australian telecommunications company offering fixed and wireless internet, and mobile phones. The Customer Advisor Tool (CAT) is used by both Telstra Call Center agents (who provide customer support over the phone) and Store agents (who assist customers in physical retail locations).
+
+Deployed in June 2015, CAT helps Telstra consultants search and view both Consumer and Telstra Business products and services in one place. Consumer products include mobile plans, home broadband, and home phones. Telstra Business products include business mobile plans and broadband services for small and medium-sized businesses.
+
+CAT allows agents to search for customer information across different systems like Siebel, legacy systems, and Salesforce using a single search. These systems contain customer accounts, billing information, services, and more. Agents can find customer information using criteria such as Mobile Number, Landline Number, BigPond Email Address, or Customer Account First and Last Name. This feature helps agents quickly and efficiently access relevant customer details.
+
+The tool also shows a 12-month billing history with a link to the customer's PDF bill. It indicates whether the customer gets email bills, the type of subscription, and the service contract end date.
+
+In the CAT system, agents can create orders for new internet connections. When a call is received at the call center, the agent verifies the caller's identity by asking questions like, "Can you please confirm your date of birth?" and "Can you please confirm your address?" Once these questions are answered correctly, the agent opens the customer's account and proceeds with the conversation.
+NBN (National Broadband Network) is owned by the government and acts as a wholesale provider for the internet. Companies like Telstra purchase internet services from NBN and then sell them to customers. Telstra operates as a retailer, while NBN serves as the wholesaler.
+
+NBN (National Broadband Network) is owned by the government and acts as a wholesale provider for the internet. Companies like Telstra buy internet services from NBN and sell them to customers. Telstra handles the retail side, while NBN provides the network infrastructure.
+
+When a new service is created, Telstra sells the NBN service to its customers. Telstra manages billing and customer support, while paying NBN for the network provision.
+
+Telstra subscribes customers to the NBN network and takes care of billing. If a customer wants to upgrade from copper cabling (like ADSL) to NBN's fibre optic cable, it's called a transition.
+
+To verify that NBN is available at an address, the agent opens the NBN site in a different tab, searches for the address, and confirms the availability of NBN technology and cables.
+
+There are different types of NBN technology:
+
+Fibre to the Premises (FTTP): The fibre optic cable runs directly to the customer's premises.
+
+Fibre to the Node (FTTN): The fibre optic cable runs to a node near the home, and from there, copper cables connect to the houses.
+
+Fibre to the Curb (FTTC): The fibre optic cable runs to the curb, but copper cables connect from the road to the house.
+
+Based on the available technology, agents can choose the appropriate plan. Customers can either order a bundle (internet connection plus landline) or just a landline (phone service).
+After capturing all the necessary information, a summary page lists all the costs. The customer needs to sign a contract, which can be done either on a printed copy or digitally.
+
+For digital signatures, an inline sign-in form is used, allowing customers to sign using their mouse. This process uses Adobe software, and the document is hosted on Adobe's server.
+
+If the printed copy option is chosen, agents can generate and print the document in the shop, have the customer sign it, then scan and upload it back into the system.
+
+When a order is created in  downstream system such as legacy, siebel & salesforce either a backup person manually processes the order and enters it into Telstra systems, or robotic programs automatically handle the order submission and necessary tasks.
+Customers and agents book OSD (Online Store Diary) appointments for in-store visits or service appointments. These appointments can be for various purposes, such as consulting with a sales representative, getting technical support, or managing other services related to their Telstra accounts. Telstra offers appointment booking for anyone, whether they are customers or not. There are four ways to book an appointment: Call the store: Customers can call the Telstra shop and request a booking over the phone. Online: Visit telstra.com.au, choose the nearest store, view available appointment slots, and book the convenient one. Mobile App: Use the Telstra mobile app to search for a store and book an appointment. Walk-in: Visit a Telstra store. If no agents are available, they may ask the customer to come back later and create a booking for them. Confirmation Notification: The customer receives a confirmation notification via their preferred communication method (SMS, email, or phone call) with all the appointment details. Appointment Reminder: Depending on the configuration, the customer may receive a reminder notification closer to the appointment time. Customer Arrives at the Store: The customer arrives at the scheduled time and checks in at the store. Agent Assignment: An available agent is assigned to the customer based on the appointment schedule. Service Provision: The agent provides the requested service, such as setting up a new internet connection, troubleshooting an issue, or discussing account details. Direct Assistance: In-Store Appointment: If the appointment is scheduled for an in-store visit, the customer arrives at the store, and the assigned agent provides assistance in person. This could involve setting up new services, troubleshooting issues, or discussing account details. Virtual Assistance: Phone Appointment: If the appointment is scheduled for a phone call, the agent contacts the customer at the designated time and provides support over the phone. Video Call Appointment: In some cases, the appointment may be conducted via a video call, allowing the agent to provide visual guidance and support. Completion and Follow-Up: Once the service is provided, the agent ensures all customer queries are addressed and may provide additional information or next steps if needed. The customer may receive a follow-up communication, such as a feedback survey or additional information about the service. Give me less sentence with exact meaning

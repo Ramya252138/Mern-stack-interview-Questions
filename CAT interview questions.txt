@@ -1,0 +1,147 @@
+In my previous role, I worked on impactful projects within the Customer Advisor Tool. 
+I developed widgets, configured new questions, and implemented logic to enhance booking management, rescheduling features, contact removal, 
+and agent exemptions. My implementations improved accuracy, efficiency, and user experience for Telstra stores. 
+These projects streamlined processes and ensured secure and effective customer management. 
+
+1. Project-Specific Questions
+✅ Q: Can you explain the purpose of the Customer Advisor Tool and how it helps Telstra stores?
+A: The Customer Advisor Tool (CAT) is designed to help Telstra store agents manage customer bookings, rescheduling, and other key processes efficiently. 
+It provides a streamlined interface for handling customer interactions, service modifications, and booking management.
+ My work focused on developing widgets, configuring new questions, and improving rescheduling and booking workflows,
+ which helped increase accuracy and efficiency for store employees.
+
+✅ Q: What were the key challenges you faced while developing widgets, and how did you solve them?
+A: One major challenge was ensuring that widgets were dynamic and reusable across different sections of the application. 
+To solve this, I used React Hook Form for handling form data efficiently and implemented modular components to improve code reusability.
+ Additionally, I optimized API calls to reduce load times and improve performance.
+Modular components are self-contained, independent building blocks of code that can be reused across multiple parts of an application. 
+Reusability: A modular component can be used in different parts of an application without duplicating code. For example, a button, form, or 
+header can be designed as a component and reused wherever needed.
+
+✅ Q: How did your implementation improve booking management and rescheduling?
+A: I worked on refining(improving) the rescheduling logic, ensuring that users could only reschedule under certain conditions (e.g., bookings before 10 AM could be rescheduled). 
+I also optimized the backend API to reduce response time and improve the user experience.
+
+✅ Q: Can you explain how you handled contact removal and agent exemptions securely?
+A: For contact removal, I implemented secure authorization checks to ensure only authorized users could delete customer details. 
+For agent exemptions, I developed a role-based access control (RBAC) system using JWT authentication in Node.js 
+to ensure that only specific agents could bypass certain booking rules.
+
+✅ Q: How did you test and ensure the reliability of the features you developed?
+A: I followed a test-driven development (TDD) approach, writing unit tests using Jest for React components 
+and API tests using Postman for backend verification. I also conducted manual testing in a staging environment to simulate real-world usage before deployment.
+
+✅ Q: What performance optimizations did you make in the tool?
+A: I optimized the app by:Reducing API response time by caching frequently accessed data.Lazy-loading components to improve initial page load time.
+Using memoization techniques (React.memo, useMemo) to prevent unnecessary re-renders. 
+
+Cache Storage: When data is requested for the first time, it's fetched from the server or database and then saved in the cache.
+
+Quick Retrieval: If the same data is requested again, it’s retrieved directly from the cache instead of making another API call.
+Improved Performance: This reduces the time required to fetch data and lightens the load on the server, leading to faster responses for users.
+
+2. Technical Questions (React.js, Node.js, API Integration, etc.)
+✅ Q: How did you implement the widgets? Did you use any React libraries like React Hook Form or Redux?
+A: Yes, I used React Hook Form to handle form validation and submission efficiently. 
+The widgets were built as reusable components, making them easy to integrate across different sections of the tool. 
+For state management, I primarily used React Context API(used to share state across a limited number of components)
+
+, but in some cases, Redux was used when the state needed to be shared across multiple components.
+
+✅ Q: Can you walk me through the logic behind rescheduling a booking?
+A: The rescheduling logic was based on time constraints and booking status:
+If a booking was before 12 AM, the system allowed rescheduling.
+If after 12 AM, it was restricted, and an override was needed.
+I integrated a backend validation check to prevent unauthorized changes and ensured a seamless UI flow for users.
+
+✅ Q: How did you ensure secure API integration while handling booking data?
+A: I implemented:JWT authentication to secure API requests.
+Rate limiting to prevent abuse of API endpoints.
+Input validation (using Joi in Node.js) to prevent SQL injection and other vulnerabilities.
+User logs in → token is generated
+Token is sent in Authorization header
+Protected routes verify the token 
+
+✅ Q: What backend optimizations did you do in Node.js?
+A: I optimized API calls by implementing:
+Database indexing for faster queries.
+Pagination for large data sets to reduce load time.
+Caching with Redis for frequently accessed data.
+
+
+✅ Q: How do you handle state management in a React application?
+A: Depending on the complexity, I use:
+React Context API for lightweight state management.
+Redux Toolkit for global state management when dealing with multiple interconnected components.
+React Query for efficient data fetching and caching.
+
+✅ Q: What techniques did you use to improve efficiency and performance?
+A:
+Debouncing & Throttling API calls to avoid unnecessary requests.
+Lazy loading of components and images to speed up page rendering.
+Optimized event listeners to reduce memory leaks.
+
+Debouncing is a technique used to limit the rate at which a function gets executed. 
+It ensures that the function is only called after a certain period of time has passed since the last call. 
+It's commonly used in scenarios like handling search input, window resize events, and button clicks to prevent multiple rapid triggers.
+
+Throttling: Ensures a function is called at most once in a specified time period, even if triggered multiple times.
+
+3. Behavioral & Problem-Solving Questions
+✅ Q: Tell me about a time when you faced a technical challenge while working on the Customer Advisor Tool. How did you overcome it?
+A: One challenge was handling high API response times when fetching booking data. To fix this, I:
+Analyzed API performance and identified slow database queries.
+Implemented indexing on frequently queried fields.
+Used Redis caching to store recently accessed booking data, reducing response time by 40%.
+I led a complex project called "Manage My Cards," where I faced several challenges with code bugs in the application. 
+To overcome these challenges, I used debugging techniques such as setting breakpoints in the code and 
+stepping through the code flow using the debug tools. 
+This method allowed me to identify and fix the issues efficiently, ensuring the project's success.
+
+✅ Q: How do you prioritize tasks when working on multiple features?
+A: I follow the Agile methodology and break down tasks into priority-based sprints. I use JIRA for tracking progress and focus on:
+High-impact features first (e.g., security & API optimizations).
+Bug fixes and UI/UX improvements.
+Code refactoring and documentation last.
+
+✅ Q: Have you ever received feedback on your work? How did you handle it?
+A: Yes, during a code review, my team suggested optimizing a function to reduce redundant API calls(Redundant API calls refers to repeated or duplicate requests made to an API when they aren't necessary). 
+I took the feedback positively, refactored the code using React Query for efficient data fetching, and improved performance by 30%.
+
+Yes during a code review, i received feedback from my senior as i need to improve code. I worked hard to improve code and practiced throughly by using website like
+react code sandbox and javascript compiler. So i took the feedback in postive that helped in a good way.
+
+✅ Q: Can you describe a time when you had to collaborate with other teams?
+A: I worked closely with the QA team to test the new rescheduling feature. They found edge cases that I hadn’t considered, like incorrect time zone conversions. I quickly fixed the issue, improving accuracy by 20%.
+We worked on ITAM incidents raised by agents on behalf of customers. 
+Since our team was not directly responsible for resolving production incidents, 
+we needed to follow up with another team to get the issues resolved. We collaborated with them through Microsoft Teams chats and calls. 
+By working together and using Teams for communication, we successfully resolved the incidents.
+✅ Q: How do you approach debugging a complex issue in production?
+A:
+Reproduce the issue in a controlled environment.
+Check logs and API responses to identify errors.
+Use debugging tools like Chrome DevTools for frontend and Postman for API testing.
+Fix the root cause, test it thoroughly, and deploy a hotfix if urgent.
+
+4. Best Practices & Security Questions
+✅ Q: How do you ensure that customer data remains secure in an application like this?
+A:
+JWT authentication & role-based access to prevent unauthorized access.
+Encryption for sensitive data (e.g., passwords and customer details).
+CORS policies & CSRF protection to prevent web attacks.
+
+✅ Q: What steps did you take to improve performance and reduce API response time?
+A:
+Database indexing & query optimization.
+Caching with Redis to avoid redundant calls.
+Lazy loading & code splitting in the frontend.
+✅ Q: How did you handle error management and logging in the system?
+A: Used:
+Winston for structured logging in Node.js.
+Global error handlers to catch exceptions.
+Custom alerts & logs in case of failed API calls.
+What strategies do you use for code reusability and maintainability?
+ 
+
+ 

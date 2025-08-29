@@ -1,0 +1,185 @@
+FProps:
+      Props are arguments passed into React components. It gives a way to pass data from one component to other components. It is similar to function arguments. Props are passed to the component in the same way as arguments passed in a function.
+
+Constructor:
+     The constructor is a method that's automatically called during the creation of an object from a class.
+Super:
+     super() will call the constructor of its parent class. This is required when you need to access some variables from the parent class.
+Bind:
+     The bind() is an inbuilt method in React that is used to pass the data as an argument to the function of a class based component.
+Blur:
+      
+     The onblur event occurs when an object loses focus. The onblur event is most often used with form validation code (e.g. when the user leaves a form field).Blur() method removes keyboard focus from the current element.
+ticker:
+     React Ticker is a lightweight, performant React component, that moves text, images and videos infinitely like a newsticker.
+Component Did Mount:
+     The componentDidMount() method allows us to execute the React code when the component is already placed in the DOM (Document Object Model). 
+     componentDidMount() is invoked immediately after a component is mounted (inserted into the tree)
+
+Mounting:
+     It is when React "renders" the component for the first time and actually builds the initial DOM from those instructions
+                                                                           (or)
+     Mounting is the process of outputting the virtual representation of a component into the final UI representation (e.g. DOM or Native Components).
+
+Rendering:
+
+    It is a process that is triggered by a change of state in some component of your application
+
+Axios:
+    It is a Javascript library that allows you to connect with the backend API and manage requests made via the HTTP protocol.
+
+Authentication: It is the process of verifying who someone is, whereas authorization is the process of verifying what specific applications, files, and data a user has access to.
+Authentication is the process of verifying someone's identity where as authorization is the process of determining actions can be performed.
+Toast:
+    Toast Notifications are popup messages that are added so as to display a message to a user. It can be a success message, warning message, or custom message. Toast Notification is also called Toastify Notifications.
+
+When use async await React JS?
+await can be put in front of any async promise-based function to pause your code on that line until the promise fulfills, then return the resulting value. You can use await when calling any function that returns a Promise, including web API functions
+
+React-async provides a declarative API to perform any REST API calls using a single React component, allowing declarative programming to be used throughout the application. It takes care of handling errors, promise resolution, and retrying promises, and deals with local asynchronous state.
+
+
+What is use state in React?
+useState is a Hook that allows you to have state variables in functional components. 
+You pass the initial state to this function and it returns a variable with the current state value (not necessarily the initial state) 
+and another function to update this value
+
+Use Dispatch?  
+This hook returns a reference to the dispatch function from the Redux store. You may use it to dispatch actions as needed
+
+Object Destructing?
+For making individual data,we haved used the data from the UseState component
+(or)
+It is the way to destruct the data from the useState componet into individual variables.
+
+Payload
+It is the amount of data
+
+Type
+For make to change the object or variable
+
+Schema
+Form Schema is used for laying out user interface (UI) components in an HTML form. 
+Specifically, it allows cloud admins and developers to provide a UI for entering parameters when creating a new instance or cloud deployment.
+
+
+Why we use useSelector in React?
+Here, the useSelector hook is used to extract “value” from the global state. We can take out any state we want to use 
+
+What is useSelector in React?
+useSelector is a function that takes the current state as an argument and returns whatever data you want from it and it 
+allows you to store the return values inside a variable 
+within the scope of you functional components instead of passing down as props.
+
+Why use React router? 
+It allows you to build single page web applications (SPA) with navigation. React Router uses component structure to call components,
+ which display the appropriate information.
+React router is a library that allows you to handle routes in a web app, using dynamic routing. Dynamic routing takes place as the app is rendering on your machine
+
+Navbar
+Navbar is a fixed (with Fixed and Through layout types) area at the top of a screen that contains Page title and navigation elements.
+
+composeWithDevTools
+seeing the changed stated values in browser with live servser,we will use this
+
+Bcrypt
+The bcrypt npm package is one of the most used packages to work with passwords in JavaScript. 
+This is security 101, but it's worth mentioning for new developers: 
+you never store a password in plain text in the database or in any other place. ... If you run bcrypt. hash() multiple times, the result will keep changing
+
+Trim
+The trim() method removes whitespace from both ends of a string and returns a new string, without modifying the original string.
+
+timestamps
+A React component for displaying a datetime in the local timezone
+
+
+Using the bcrypt.hash method, let's see how we can compare a provided password with a stored hash. Since we are not connecting to a database in this example, we are going to create the hash and save it somewhere, like a text editor. The hash I got is:
+
+$2b$10$69SrwAoAUNC5F.gtLEvrNON6VQ5EX89vNqLEqU655Oy9PeT/HRM/a.
+
+ window.localStorage:
+ The localStorage object stores data with no expiration date.The data is not deleted when the browser is closed, and are available for future sessions.
+localStorage.setItem(key, value);
+
+JSON.stringify(res.data)
+The JSON.stringify() method converts a JavaScript object or value to a JSON string.
+
+React Dom:
+It is a package that provides DOM specific methods that can be used at the top level of a web app to enable an efficient way of
+ managing DOM elements of the web page
+
+createRef() method
+This method is used to access any DOM element in a component and it returns a mutable ref object(current value) which will be persisted as long as the component is placed in the DOM.
+
+readdirSync()
+ It is used to synchronously read the contents of a given directory. The method returns an array with all the file names or objects in the directory. The options argument can be used to change the format in which the files are returned from the method. Syntax: fs.readdirSync( path, options )
+
+JSON Web Token (JWT) 
+It is a means of representing claims to be transferred between two parties. The claims in a JWT are encoded(transfer) as a JSON object that is digitally signed using JSON Web Signature (JWS) and/or encrypted(drawing) using JSON Web Encryption (JWE).
+
+JSON Web Token
+A JSON Web Token (JWT), is a character string that permits only the server can read the content of the token based on a secret.
+ it defines a secured protocol that transmits restricted information. With this, it's able to confirm the client's authenticity.
+
+That means when a user authenticates himself the server generates a base64url encoded and digitally signed and encrypted, where we just call this: token. With this token, it sets on the API's header to avoid authenticates again. It's valid until the time of expiration.
+ENV 
+It is a global variable that is injected during runtime. It is a view of the state of the system environment variables. When we set an environment variable, it is loaded into process.
+
+React Stripe.js 
+It is a thin wrapper around Stripe Elements. It allows you to add Elements to any React app.
+
+readdirSync() 
+This method is used to synchronously(simultaneous) read the contents of a given directory.
+fs(file system). readFileSync() returns a Buffer if you don't specify an encoding.
+
+Cross-Origin Resource Sharing (CORS) 
+It is an HTTP-header based mechanism that allows a server to indicate any origins (domain, scheme, or port) other than its own from which a browser should permit loading resources
+
+HTTP headers
+ let the client and the server pass additional information with an HTTP request or response. An HTTP header consists of its case-insensitive name followed by a colon ( : ), then by its value. Whitespace before the value is ignored
+
+Morgan 
+It is an HTTP request level Middleware. It is a middleware function using the given format and options.The format function will be called with three arguments tokens, req, and res, where tokens is an object with all defined tokens, req is the HTTP request and res is the HTTP response.
+
+Does dotenv work with React?
+Dotenv is commonly used (create-react-app uses it, so there) and will get the variables from our . env file and add them to the global process.
+
+what are middleware in React redux?
+Redux Middleware allows you to intercept every action sent to the reducer so you can make changes to the action or cancel the action.
+ Middleware helps you with logging, error reporting, making asynchronous requests, and a whole lot more
+
+Use Effect
+It contains two terms that is function and dependencies.First return statement is exeduted and then use effect will be executed.
+
+Map
+it iterates array values and use as a individual components
+
+Filter
+It is used for to filter the array values and objects
+
+Moment.js as a better way to calculate date and time. Moment. js provides a wrapper for the native JavaScript date object.
+
+Avatars are found throughout material design with uses in everything from tables to dialog menus. Material UI for React has this component available for us, and it is very easy to integrate
+ 
+Antd:
+Following the Ant Design specification, we developed a React UI library antd that contains a set of high quality components and demos for building rich, interactive user interfaces. 
+
+use Memo().
+The useMemo is a hook used in the functional component of react that returns a memoized value
+
+
+
+
+import Calcs  from '../models/Calc';
+exports.addCalc = async (req, res) => {
+    const employee = req.body;
+    const emp = new Calcs(employee);
+    await emp.save();
+    res.status(201).json({success:true})
+}
+exports.getCalc = async (req, res) => {
+    const employees = await Calcs.find();
+    console.log(employees)
+    res.json(employees);
+}+

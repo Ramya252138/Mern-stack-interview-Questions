@@ -1,0 +1,85 @@
+Discover Manage My Cards application is part of the Discover Account Center project. It will
+render the Eligible wallets by checking the eligibility of the wallets. Then When Customer click
+on the Add Card, it will get add into the respective wallets by doing the authentication.
+It also renders the Active cards of the ;pcustomer by calling the backend services to fetch only
+active cards. Here cards will get displayed with Deactivate button to deactivate the card if the
+customer lose their cards.
+
+The 'Manage My Cards' feature is designed for Discover Financial Services customers. 
+The main users are Discover cardholders in the U.S., including individuals and small businesses, 
+who use Discover credit cards. It also supports authorized users added to an account. 
+These customers typically manage their cards through the Discover mobile app or web platform.
+ 
+ 
+ Subject: Wallet Eligibility Feature Implementation
+
+I developed a feature to check Wallet Eligibility in the Manage My Cards application. 
+The home page displays a list of active cards, and only active cards can be added to digital wallets.
+
+Feature Workflow:
+Checking Wallet Eligibility:
+-----------------------------
+
+When a user selects a card, the system checks if it has 
+an expiration date and verifies its wallet eligibility by
+sending a request to the backend API.
+The backend validates the data and updates the user’s account database.
+
+OTP Authentication Before Adding Card:
+---------------------------------------
+
+If the card is eligible, the "Add to Wallet" button is enabled.
+Before adding the card, we authenticate the user via OTP verification (sent via SMS or Email).
+We used NodeMailer to send OTP emails from the backend service.
+The user enters the OTP, which is then validated before completing the process.
+
+Handling Inactive or Blocked Cards:
+-----------------------------------
+
+If a card is inactive or blocked, we display an appropriate message:
+"We can’t check wallet eligibility at the moment. Please try again later."
+"Your card is blocked. Please contact customer support."
+"Your card is inactive. Please activate your account to proceed."
+ 
+1. How did you create the user login system?
+"I developed a JWT-based authentication system for secure user login. When a user logs in, the backend verifies the credentials, 
+generates a JWT token, and sends it to the client. The token is stored in local storage or HTTP-only cookies for security. 
+Middleware validates the token on each request to ensure secure access to protected routes."
+
+Tech Used: Node.js, Express, MongoDB, bcrypt for password hashing, JWT for token generation and authentication.
+
+2. How did you develop the check-in feature?
+"I implemented a check-in feature that captures the user’s location and timestamp using the Geolocation API in the frontend. 
+When a user checks in, the system sends their latitude, longitude, and timestamp to the backend, 
+which stores this data in the database for tracking and reporting purposes."
+
+Tech Used: React/Angular (frontend), Geolocation API, Node.js (backend), MongoDB (database).
+
+3. How did you implement admin login and role-based access control?
+"I created an admin login system using JWT, similar to user authentication. 
+I implemented role-based access control (RBAC) by storing user roles in the database. 
+Middleware checks the user role before granting access to admin-only endpoints, 
+ensuring that only authorized users can manage check-ins and user data."
+Tech Used: JWT, Role-Based Access Control (RBAC), Express Middleware, MongoDB.
+
+4. How did you develop CRUD operations?
+"I implemented CRUD operations for both users and check-in data. 
+The admin can Create, Read, Update, and Delete user accounts and check-in records. 
+The backend exposes REST APIs for these operations, and the frontend interacts with them via API calls."
+Tech Used:
+Backend: Node.js, Express, MongoDB (Mongoose ORM).
+Frontend: React/Angular for managing user interactions.
+APIs: RESTful services for handling CRUD operations.
+
+5. How did you create a dashboard for the admin?
+"I built an admin dashboard that provides reports based on location-based check-ins and the number of associates. 
+The dashboard fetches data from the database and displays it using charts, tables, and filters. 
+Admins can analyze check-in trends, manage users, and export reports."
+
+Tech Used:
+Frontend: React/Angular with Chart.js or D3.js for data visualization.
+Backend: Node.js, Express for data retrieval.
+Database: MongoDB for storing check-in details.
+ 
+ 
+ 

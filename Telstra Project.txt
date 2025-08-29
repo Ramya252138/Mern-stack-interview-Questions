@@ -1,0 +1,12 @@
+Telstra is an Australian telecommunications company offering fixed and wireless internet, and mobile phones. The Customer Advisor Tool (CAT) is used by both Telstra Call Center agents (who provide customer support over the phone) and Store agents (who assist customers in physical retail locations).
+
+Deployed in June 2015, CAT helps Telstra consultants search and view both Consumer and Telstra Business products and services in one place. Consumer products include mobile plans, home broadband, and home phones. Telstra Business products include business mobile plans and broadband services for small and medium-sized businesses.
+
+CAT allows agents to search for customer information across different systems like Siebel, legacy systems, and Salesforce using a single search. These systems contain customer accounts, billing information, services, and more. Agents can find customer information using criteria such as Mobile Number, Landline Number, BigPond Email Address, or Customer Account First and Last Name. This feature helps agents quickly and efficiently access relevant customer details.
+
+The tool also shows a 12-month billing history with a link to the customer's PDF bill. It indicates whether the customer gets email bills, the type of subscription, and the service contract end date.
+
+In the CAT system, agents can create orders for new internet connections. When a call is received at the call center, the agent verifies the caller's identity by asking questions like, "Can you please confirm your date of birth?" and "Can you please confirm your address?" Once these questions are answered correctly, the agent opens the customer's account and proceeds with the conversation.
+NBN (National Broadband Network) is owned by the government and acts as a wholesale provider for the internet. Companies like Telstra purchase internet services from NBN and then sell them to customers. Telstra operates as a retailer, while NBN serves as the wholesaler.
+
+When a new service is created, Telstra sells the NBN service to its customers. Telstra handles billing and customer support, while paying NBN for the network provision and infrastructure.

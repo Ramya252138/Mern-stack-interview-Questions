@@ -1,0 +1,74 @@
+Telstra is an Australian telecom company offering internet and mobile phone services. The Customer Advisor Tool (CAT), launched in June 2015, helps 
+Telstra Call Center and Store agents provide customer support by searching and viewing both consumer and business products.
+consumer products includes mobile plans, home plans and business products include bussines broadband services.
+
+CAT allows agents to search for customer information across systems like Siebel, legacy systems, and Salesforce using criteria like Mobile Number,
+ Landline Number, Email Address, or Customer Name. 
+ 
+It also shows a 12-month billing history with PDF bill links and details like email bill preferences, subscription type, and service contract end date. 
+Agents can create new internet connection orders and verify caller identities by asking for date of birth and address.
+
+NBN (National Broadband Network) is a government-owned wholesale internet provider. Telstra buys NBN services and sells them to customers,
+ managing billing and support.Agents check NBN availability at addresses and choose the right technology type (FTTP, FTTN, FTTC). 
+ Customers can order internet and landline bundles or just a landline.
+
+After gathering all information, agents present a summary of costs. Customers sign contracts digitally using Adobe software or on printed copies that 
+are scanned and uploaded. Orders are processed manually by staff or automatically by robotic programs in systems like legacy, Siebel,and Salesforce.
+
+Customers and agents book OSD (Online Store Diary) appointments for various services like sales consultations, technical support, or Telstra account
+management.Anyone can book an appointment via four methods: calling the store, visiting telstra.com.au, using the Telstra mobile app, 
+or walking into a Telstra store.
+
+upon booking customer receives a confirmation notification and may get a remainder. They check in the store at the schedule time.
+An available agent is assigned to provide a requested servie either directly in store, over the phone or via video call.
+ after the service follow up commumunication such as feedback surveys or additional information may be sent to the custoemr
+
+The 'Manage My Cards' feature is designed for Discover Financial Services customers.
+ The main users are Discover cardholders in the U.S., including individuals and small businesses,
+ who use Discover credit cards. It also supports authorized users added to an account.
+ These customers typically manage their cards through the Discover mobile app or web platform.
+
+Discover Manage My Cards application is part of the Discover Account Center project. It will
+render the Eligible wallets by checking the eligibility of the wallets. Then When Customer click
+on the Add Card, it will get add into the respective wallets by doing the authentication.
+It also renders the Active cards of the ;pcustomer by calling the backend services to fetch only
+active cards. Here cards will get displayed with Deactivate button to deactivate the card if the
+customer lose their cards.
+
+
+ I worked on impactful projects within the Customer Advisor Tool. 
+I developed widgets, configured new questions, and implemented logic to enhance booking management,
+ rescheduling features, contact removal, and agent exemptions. 
+My implementations improved accuracy, efficiency, and user experience for Telstra stores. 
+These projects streamlined processes and ensured secure and effective customer management.
+
+📌 Final Year Project: Road Hand – Telstra CAT Integration
+1. How much do you know about your project? I have a thorough understanding of both the business logic and technical implementation of my project. I studied how Telstra’s Customer Advisor Tool (CAT) integrates customer data from legacy systems, Salesforce, and Siebel, and how agents use it to streamline support workflows. My grasp covers system architecture, data flow, and end-user interaction.
+
+2. Was there an HR component in your project? Yes, indirectly. The project involved streamlining how agents (both in-store and in call centers) manage customer interactions, which affects operational efficiency — a key concern of HR and administrative teams.
+
+3. Did you clearly understand the project you worked on? What was your role? Absolutely. My role included:
+
+Designing UI/UX flows for agent login and NBN service lookup
+
+Coding modules for unified customer search logic
+
+Testing reauthentication triggers using mock profiles
+
+Documenting processes, including integration points with Adobe forms
+
+Coordinating with mentors for defining use cases and validating flow logic
+
+4. What difficulties did you face during development?
+
+Challenge: Handling token expiration and user session management Solution: Investigated Microsoft Entra policies and adjusted conditional access policies
+
+Challenge: Connecting multiple customer data sources with uniform search Solution: Created abstracted logic to normalize input parameters for mobile, email, and name-based searches
+
+5. What language did you use for the software components? Primarily JavaScript (for frontend logic and Adobe form integration) and Python (for backend simulation and automation scripts).
+
+6. How much time did it take to complete? What was the cost involved? The project took approximately 4 months to develop, test, and document. The total cost was around ₹15,000, including expenses for development tools, testing environments, and Adobe form licenses.
+
+7. Were there any comparisons or benchmarking done? Yes. We benchmarked the CAT login and NBN order creation flow against older Telstra systems. Results showed a 20–25% reduction in the average time to retrieve customer info and initiate service orders.
+
+8. Is this your final project for showcase? Yes, this is my confirmed final project, and I’ll be defending it during my final submission and interviews. It aligns well with real-world applications and showcases integration skills across customer platforms.
